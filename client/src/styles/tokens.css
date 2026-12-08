@@ -1,0 +1,123 @@
+/*!
+ * Mestri · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+ * mydesignnexus
+ */
+
+:root {
+  /* Hi-Vis Workshop — Light (Default for Sunlight) */
+  --bg: #F5F5F2;
+  --surface: #FFFFFF;
+  --surface-2: #E9E9E4;
+  --line: #CFCFC8;
+  --ink: #0D0E0F;
+  --ink-2: #4A4D50;
+  --primary: #FFC21A;
+  --on-primary: #0D0E0F;
+  --link: #1F4FB8;
+  --pass: #16794A;
+  --out: #C2410C;
+  --stop: #B42318;
+  --hazard: #0D0E0F;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-14: 56px;
+  --space-20: 80px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  /* Shadows */
+  --shadow-1: 0 2px 6px rgba(13, 14, 15, 0.08), 0 1px 2px rgba(13, 14, 15, 0.06);
+  --shadow-2: 0 12px 32px rgba(13, 14, 15, 0.14), 0 4px 10px rgba(13, 14, 15, 0.08);
+
+  /* Typography */
+  --font-sans: "Barlow", "Noto Sans Kannada", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-condensed: "Barlow Condensed", "Barlow", "Noto Sans Kannada", "Noto Sans Devanagari", sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Map to shadcn/Tailwind variables */
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --card: var(--surface);
+  --card-foreground: var(--ink);
+  --popover: var(--surface);
+  --popover-foreground: var(--ink);
+  --primary-foreground: var(--on-primary);
+  --secondary: var(--surface-2);
+  --secondary-foreground: var(--ink);
+  --muted: var(--surface-2);
+  --muted-foreground: var(--ink-2);
+  --accent: var(--surface-2);
+  --accent-foreground: var(--ink);
+  --destructive: var(--stop);
+  --destructive-foreground: #FFFFFF;
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--link);
+  --radius: 10px;
+  --sidebar: var(--surface);
+  --sidebar-foreground: var(--ink);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--on-primary);
+  --sidebar-accent: var(--surface-2);
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-border: var(--line);
+  --sidebar-ring: var(--link);
+}
+
+.dark {
+  /* Hi-Vis Workshop — Dark (Basements & Night Calls) */
+  --bg: #0E0F10;
+  --surface: #17191B;
+  --surface-2: #212427;
+  --line: #33373B;
+  --ink: #F2F2EE;
+  --ink-2: #B3B6B8;
+  --primary: #FFC21A;
+  --on-primary: #0D0E0F;
+  --link: #8DB2FF;
+  --pass: #4FD18F;
+  --out: #FB923C;
+  --stop: #F47067;
+  --hazard: #0D0E0F;
+
+  --shadow-1: 0 2px 8px rgba(0, 0, 0, 0.45);
+  --shadow-2: 0 16px 40px rgba(0, 0, 0, 0.65);
+
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --card: var(--surface);
+  --card-foreground: var(--ink);
+  --popover: var(--surface);
+  --popover-foreground: var(--ink);
+  --primary-foreground: var(--on-primary);
+  --secondary: var(--surface-2);
+  --secondary-foreground: var(--ink);
+  --muted: var(--surface-2);
+  --muted-foreground: var(--ink-2);
+  --accent: var(--surface-2);
+  --accent-foreground: var(--ink);
+  --destructive: var(--stop);
+  --destructive-foreground: #0D0E0F;
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--link);
+  --sidebar: var(--surface);
+  --sidebar-foreground: var(--ink);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--on-primary);
+  --sidebar-accent: var(--surface-2);
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-border: var(--line);
+  --sidebar-ring: var(--link);
+}
